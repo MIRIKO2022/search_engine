@@ -1,6 +1,5 @@
 """
-TF-IDF Search Engine — Flask Web Server
-Serves the frontend and exposes JSON API endpoints.
+TF-IDF Search Engine
 """
 
 import os
